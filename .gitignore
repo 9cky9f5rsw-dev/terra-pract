@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan.out
+crash.log
+awscliv2.zip
+aws/
